@@ -1,6 +1,6 @@
 .venv/*
 
-*test/
+*tests/
 
 *logs/
 
