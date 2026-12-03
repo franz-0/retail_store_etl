@@ -1,6 +1,8 @@
 .venv/*
 
-*tests/
+*tests
+
+test/*
 
 *logs/
 
@@ -12,3 +14,7 @@ data/*
 *pyc
 *.ipynb_checkpoints/
 *.ipynb
+*.gitignore
+*.env
+*.duckdb
+*.db
